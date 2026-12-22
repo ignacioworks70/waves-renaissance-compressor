@@ -62,3 +62,4 @@ Learn the manual release curve before you rely on ARC. Set it slow enough that y
 Waves and Renaissance Compressor are trademarks of Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior may differ between plugin versions.
 
 <!-- m:5da066b83c -->
+
